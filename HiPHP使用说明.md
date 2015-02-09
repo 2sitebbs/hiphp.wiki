@@ -9,4 +9,4 @@ Welcome to the hiphp wiki!
 
 ## 安装检查
 * 分别访问网址：http://你的域名/hiphp目录/index.php、http://你的域名/hiphp目录/admin.php
-* 访问结果应与官方线上演示一致：[HiPHP前台演示](http://hiphp.2sitebbs.com/?controller=demo)、[HiPHP后台演示](http://hiphp.2sitebbs.com/admin.php?controller=demo)；
+* 访问结果应与官方线上演示一致：[HiPHP前台演示](http://hiphp.org/?controller=demo)、[HiPHP后台演示](http://hiphp.org/admin.php?controller=demo)；
